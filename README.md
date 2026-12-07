@@ -9,7 +9,7 @@
 | Thư mục | Nội dung |
 |---|---|
 | [docs/decuong.pdf](docs/decuong.pdf) | Đề cương (tóm tắt, giới thiệu, mục tiêu, nội dung và phương pháp, kết quả mong đợi, tài liệu tham khảo) |
-| [slides/slides.pdf](slides/slides.pdf) | Slide trình bày (10 trang); [slides.pptx](slides/slides.pptx) là bản chỉnh sửa được |
+| [slides/slides.pdf](slides/slides.pdf) | Slide trình bày (8 trang); [slides.pptx](slides/slides.pptx) là bản chỉnh sửa được |
 | [slides/poster.pdf](slides/poster.pdf) | Poster |
 | [video/script.md](video/script.md) | Kịch bản video 5 phút |
 | [survey/research_survey.md](survey/research_survey.md) | Khảo sát tài liệu, có nhãn VERIFIED / INFERRED / UNVERIFIED cho từng nguồn |
