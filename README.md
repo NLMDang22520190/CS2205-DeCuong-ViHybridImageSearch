@@ -1,4 +1,4 @@
-# Tìm kiếm lai và gắn thẻ tự động cho truy vấn tiếng Việt trên kho ảnh số
+﻿# Tìm kiếm lai và gắn thẻ tự động cho truy vấn tiếng Việt trên kho ảnh số
 
 Đồ án cuối kỳ CS2205 – Phương pháp nghiên cứu khoa học (UIT). Đây là **đề cương nghiên cứu**: repo chưa có kết quả thực nghiệm.
 
@@ -37,4 +37,5 @@ Repo không chứa ảnh. Dự kiến chỉ công bố mã ảnh, đường dẫ
 
 ## Tác giả
 
-Đăng Nguyễn Lưu Minh – CS2205, UIT.
+Nguyễn Lưu Minh Đăng (MSSV 26848028) – CS2205.AUG2026, UIT.
+
