@@ -1,9 +1,9 @@
 import os, subprocess
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fig")
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-BLUE = "#1F5FBF"; TEAL = "#1B7A9B"; ORG = "#D9730D"; INK = "#1F2937"; MUT = "#6B7280"; LIGHT = "#EAF2FB"; LINE = "#C9D6E8"
-FONT = "font-family:'Segoe UI',Arial,sans-serif"
+BLUE = "#4285F4"; TEAL = "#1A56C4"; ORG = "#E8710A"; INK = "#1F2937"; MUT = "#6B7280"; LIGHT = "#EAF1FE"; LINE = "#C9D6E8"
+FONT = "font-family:'Roboto','Segoe UI',Arial,sans-serif"
 
 
 def box(x, y, w, h, t, fill="#fff", stroke=BLUE, fs=26, col=INK, bold=True, sw=3, rx=14):
@@ -94,3 +94,15 @@ for i, (k, v) in enumerate(rows):
 b += f'<text x="20" y="440" font-size="22" fill="{INK}">Cùng một nhãn đúng, so sánh S1 đến S4</text>'
 open(f"{OUT}/fig_query.svg", "w", encoding="utf8").write(svg(780, 470, b))
 
+
+import time
+for n, (w, h) in {"fig_search": (1600, 500), "fig_tag": (1600, 400), "fig_tradeoff": (900, 560), "fig_query": (780, 470)}.items():
+    hp = os.path.join(OUT, n + ".html"); png = os.path.join(OUT, n + ".png")
+    open(hp, "w").write(f'<html><body style="margin:0"><img src="{n}.svg" style="display:block"></body></html>')
+    if os.path.exists(png): os.remove(png)
+    subprocess.run([EDGE, "--user-data-dir=" + os.path.join(OUT, "prof_" + n), "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
+                    f"--window-size={w},{h}", "--screenshot=" + png, "file:///" + hp.replace("\\", "/")], timeout=120, capture_output=True)
+    for _ in range(30):
+        if os.path.exists(png): break
+        time.sleep(1)
+    print(n, os.path.exists(png))

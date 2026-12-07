@@ -14,6 +14,7 @@
 | [video/script.md](video/script.md) | Kịch bản video 5 phút |
 | [survey/research_survey.md](survey/research_survey.md) | Khảo sát tài liệu, có nhãn VERIFIED / INFERRED / UNVERIFIED cho từng nguồn |
 | [figures/](figures) | Hình sơ đồ (SVG, PNG) dùng trong slide và poster; `make_figs.py` sinh lại |
+| [docs/photo_credits.md](docs/photo_credits.md) | Tác giả và giấy phép của ảnh dùng trong slide, poster |
 | [eval/](eval) | Bộ khung đánh giá: nDCG@10, Recall@k, MRR, RRF, đường cong độ chính xác theo độ phủ, kèm test |
 | [data/](data) | Mẫu tệp truy vấn và bản ghi giấy phép ảnh (chưa có dữ liệu thật) |
 
